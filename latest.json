@@ -1,7 +1,7 @@
 {
-  "version": "0.10.43",
-  "url": "https://github.com/skieswery/lumina-releases/releases/download/v0.10.43/Lumina-Setup-0.10.43.exe",
-  "notes": "- Исправили зависание карточек героев после рисования во Flow и при повторном открытии чата.\n- Lumina Connect 0.3.234 повторно передаёт готовый портрет при временном обрыве связи. Повторная генерация при этом не запускается.\n- Если Flow прикрепил только часть референсов, расширение показывает причину по-русски.",
+  "version": "0.10.44",
+  "url": "https://github.com/skieswery/lumina-releases/releases/download/v0.10.44/Lumina-Setup-0.10.44.exe",
+  "notes": "- В настройках появилась папка для сборки и готовых MP4. Можно выбрать другой диск, например D:. Временные файлы нового рендера тоже записываются туда.\n- LUMINA проверяет свободное место перед основными этапами сборки и сообщает, в какой папке его не хватило.\n- При повторе текущего запуска используются готовые кадры и озвучка.\n- Исправлено ошибочное сообщение «Lumi перегружена (код 503)» при сбое FFmpeg.",
   "mac": {
     "arm64": "https://github.com/skieswery/lumina-releases/releases/download/v0.10.39/Lumina-0.10.39-mac-arm64.dmg",
     "x64": "https://github.com/skieswery/lumina-releases/releases/download/v0.10.39/Lumina-0.10.39-mac-x64.dmg"
