@@ -1,7 +1,7 @@
 {
-  "version": "0.10.46",
-  "url": "https://github.com/skieswery/lumina-releases/releases/download/v0.10.46/Lumina-Setup-0.10.46.exe",
-  "notes": "Единый Lumi Core, выбор движков общения и производства, 15 Skills, Voice Director, новые стили и языки, библиотека проектов, обновлённый каталог голосов Lumean и Lumina Connect 0.3.237.",
+  "version": "0.10.47",
+  "url": "https://github.com/skieswery/lumina-releases/releases/download/v0.10.47/Lumina-Setup-0.10.47.exe",
+  "notes": "Вернули две карточки в ряд во вкладке «Стили», убрали метки Beta. Lumina Connect 0.3.238 входит в обновление. По умолчанию для анимации используется Veo 3.1 Lite. Улучшили проверку формата, поиск референсов и дорисовку недостающих кадров.",
   "mac": {
     "arm64": "https://github.com/skieswery/lumina-releases/releases/download/v0.10.39/Lumina-0.10.39-mac-arm64.dmg",
     "x64": "https://github.com/skieswery/lumina-releases/releases/download/v0.10.39/Lumina-0.10.39-mac-x64.dmg"
